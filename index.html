@@ -3,176 +3,279 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Le logiciel du bureau de votre association - AssoPilot</title>
-    <meta name="description" content="Membres, cotisations et trésorerie, pensés pour les bénévoles du bureau : des mots simples, sans jargon comptable, et des comptes prêts pour l'assemblée générale.">
-    <meta name="color-scheme" content="light dark">
+    <title>Quoro - Gérer son asso comme un pro</title>
+    <meta name="description" content="Membres, cotisations, trésorerie, billetterie, buvette : Quoro remplace les tableurs et les cahiers, avec des mots simples pour les bénévoles.">
+    <meta name="theme-color" content="#FAF5EE">
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+    <link rel="preload" href="assets/fonts/nunito-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="assets/style.css">
+    <script src="assets/script.js" defer></script>
 </head>
 <body>
-    <a class="skip-link" href="#contenu">Aller au contenu</a>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
 
-    <header class="site-header">
-        <div class="wrap header-row">
-            <a href="./" aria-label="AssoPilot, accueil">
-                <img class="logo logo-header" src="assets/brand_logo.svg" alt="AssoPilot">
-            </a>
-            <nav class="sections" aria-label="Sections">
-                <a href="#fonctions">Fonctionnalités</a>
-                <a href="#pointage">Des comptes justes</a>
+<div class="page">
+    <div class="deco" aria-hidden="true">
+        <svg viewBox="0 0 720 720" focusable="false"><circle cx="360" cy="360" r="270" fill="none" stroke="#FBD9CC" stroke-width="96"/></svg>
+    </div>
+
+    <header class="nav-w">
+        <div class="w nav">
+            <a href="./"><img class="qlogo" src="assets/quoro-logo.svg" width="113" height="34" alt="Quoro, accueil"></a>
+            <span class="beta sm">Bêta</span>
+            <nav class="nav-l" aria-label="Sections">
+                <a href="#fonctionnalites">Fonctionnalités</a>
+                <a href="#modules">Modules</a>
+                <a href="#beta">La bêta</a>
+                <a href="#questions">Questions</a>
             </nav>
-            <div class="header-actions">
-                <a class="button button-ghost" href="https://app.asso-pilot.fr/login">Se connecter</a>
+            <div class="nav-r">
+                <a class="btn btn-ghost" href="https://app.quoro.fr/login">Se connecter</a>
             </div>
         </div>
     </header>
 
     <main id="contenu">
-        <section class="hero" aria-labelledby="hero-t">
-            <div class="wrap hero-grid">
+        <section class="w hero" aria-labelledby="hero-title">
+            <div class="h-txt">
+                <span class="beta"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v7.31M14 9.3V2M8.5 2h7M14 9.3a6.5 6.5 0 1 1-4 0"/><path d="M5.52 16h12.96"/></svg>Version bêta · un an offert aux associations testeuses</span>
+                <h1 id="hero-title">Gérer son asso<br>comme un <em>pro</em>.</h1>
+                <p class="lead">Membres, cotisations, trésorerie, billetterie, buvette : Quoro remplace les tableurs et les cahiers, avec des mots simples pour les bénévoles.</p>
+            </div>
+            <ul class="h-stats">
+                <li class="hs"><b>70 %</b><span>des associations gèrent encore leurs comptes sur Excel ou sur papier.</span></li>
+                <li class="hs"><b>1 outil</b><span>au lieu d'un tableur, d'un cahier de caisse et d'une billetterie.</span></li>
+                <li class="hs"><b>5 min</b><span>pour inscrire l'association et importer les membres.</span></li>
+            </ul>
+            <a class="more" href="#fonctionnalites"><span>En savoir plus</span><span class="more-i"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M19 12l-7 7-7-7"/></svg></span></a>
+        </section>
+
+        <section class="w sec" id="fonctionnalites" aria-labelledby="fonctionnalites-title">
+            <div class="sec-h">
+                <span class="kick">Fonctionnalités</span>
+                <h2 id="fonctionnalites-title">Tout se parle, tout se retrouve dans le bilan.</h2>
+                <p>Une vente au bar, un billet vendu, un don : chaque geste arrive tout seul dans la trésorerie.</p>
+            </div>
+            <div class="bento">
+                <article class="bt s4 r2 dk">
+                    <span class="tag"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>Caisse du bar</span>
+                    <h3>Une caisse tactile, un panier par personne.</h3>
+                    <p>Tarif membre automatique, remises, paniers offerts. Chaque vente décompte le stock et arrive dans la trésorerie.</p>
+                    <div class="vis pos">
+                        <div class="tiles" aria-hidden="true"><i class="a"></i><i class="a"></i><i class="a"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="c"></i><i class="c"></i></div>
+                        <dl class="docv">
+                            <div><dt>2 × Burger</dt><dd>17,00 €</dd></div>
+                            <div><dt>2 × Coca</dt><dd>5,00 €</dd></div>
+                            <div><dt>1 × Cookie</dt><dd>2,50 €</dd></div>
+                            <div class="tot"><dt>Total</dt><dd>24,50 €</dd></div>
+                        </dl>
+                    </div>
+                </article>
+                <article class="bt s2">
+                    <span class="tag"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2M13 17v2M13 11v2"/></svg>Billetterie</span>
+                    <h3>142 billets vendus</h3>
+                    <div class="vis bars" aria-hidden="true"><i style="height: 20%"></i><i style="height: 45%"></i><i style="height: 30%"></i><i style="height: 60%"></i><i style="height: 40%"></i><i style="height: 90%"></i><i style="height: 70%"></i><i class="o" style="height: 55%"></i></div>
+                </article>
+                <article class="bt s2">
+                    <span class="tag"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4M10 13h4M10 17h4"/></svg>Reçus fiscaux</span>
+                    <h3>Cerfa en un clic</h3>
+                    <dl class="vis docv">
+                        <div><dt>Donateur</dt><dd>Hélène DUPONT</dd></div>
+                        <div><dt>Montant</dt><dd>150,00 €</dd></div>
+                        <div><dt>Réduction</dt><dd>99,00 €</dd></div>
+                    </dl>
+                </article>
+                <article class="bt s2">
+                    <span class="tag"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Permanences</span>
+                    <h3>Le planning des bénévoles</h3>
+                    <div class="vis wk" aria-hidden="true"><i></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="m"></i><i class="f"></i><i></i></div>
+                    <p class="wk-l"><span><i class="f"></i>pourvu</span><span><i class="m"></i>à pourvoir</span></p>
+                </article>
+                <article class="bt s2">
+                    <span class="tag"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 22h18M6 18v-7M10 18v-7M14 18v-7M18 18v-7M12 2l8 5H4z"/></svg>Trésorerie</span>
+                    <h3>Pointé jusqu'à zéro</h3>
+                    <div class="vis"><span class="ok"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Reste à retrouver : 0,00 €</span></div>
+                </article>
+                <article class="bt s2 or">
+                    <span class="tag"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></svg>Bilan</span>
+                    <h3>Résultat de l'exercice</h3>
+                    <p class="vis big">+8 345 €</p>
+                </article>
+                <article class="bt s3">
+                    <span class="tag"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6M15.5 7.5l3 3L22 7l-3-3"/></svg>Accès à la salle</span>
+                    <h3>Badges et codes par créneau</h3>
+                    <p>Ouvrez la salle de répétition aux choristes le mardi et le jeudi soir, et à personne d'autre.</p>
+                </article>
+                <article class="bt s3 wide">
+                    <span class="tag"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>Membres</span>
+                    <h3>48 membres, 87 % à jour</h3>
+                    <p>Cotisations, échéanciers, relances. Le reste à payer est calculé pour vous.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="band" id="modules" aria-labelledby="modules-title">
+            <div class="w sec">
+                <div class="sec-h">
+                    <span class="kick">Les modules</span>
+                    <h2 id="modules-title">Activez seulement ce dont vous avez besoin.</h2>
+                    <p>Chaque module se branche sur le socle : une vente au bar ou un billet vendu arrive tout seul dans la trésorerie. Les modules arrivent au fil de la bêta.</p>
+                    <div class="md-leg">
+                        <span class="md-st ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Disponible</span>
+                        <span class="md-st soon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Bientôt</span>
+                        <span class="md-st plan"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.33 2q2 0 3.67-.78a.5.5 0 0 1 .7.46v10.64a1 1 0 0 1-.6.92A8 8 0 0 1 15.33 16C13 16 11 14 8 14a8 8 0 0 0-4 1"/></svg>Prévu</span>
+                    </div>
+                </div>
+                <div class="mods">
+                    <article class="md is-ok">
+                        <div class="md-top">
+                            <span class="md-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+                            <span class="md-st ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Disponible</span>
+                        </div>
+                        <h3>Membres et cotisations</h3>
+                        <p>Fiches, qualités, formules et échéanciers, avec ce qu'il reste à payer calculé pour vous.</p>
+                    </article>
+                    <article class="md is-ok">
+                        <div class="md-top">
+                            <span class="md-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 22h18M6 18v-7M10 18v-7M14 18v-7M18 18v-7M12 2l8 5H4z"/></svg></span>
+                            <span class="md-st ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Disponible</span>
+                        </div>
+                        <h3>Trésorerie et pointage</h3>
+                        <p>Comptes, opérations, chèques à encaisser et pointage jusqu'à zéro.</p>
+                    </article>
+                    <article class="md is-soon">
+                        <div class="md-top">
+                            <span class="md-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></svg></span>
+                            <span class="md-st soon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Bientôt</span>
+                        </div>
+                        <h3>Budget et bilan</h3>
+                        <p>Prévu, réalisé et compte de résultat, prêts pour l'assemblée générale.</p>
+                    </article>
+                    <article class="md is-soon">
+                        <div class="md-top">
+                            <span class="md-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg></span>
+                            <span class="md-st soon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Bientôt</span>
+                        </div>
+                        <h3>Caisse du bar</h3>
+                        <p>Une caisse tactile avec paniers par personne, tarif membre et remises.</p>
+                    </article>
+                    <article class="md is-soon">
+                        <div class="md-top">
+                            <span class="md-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></svg></span>
+                            <span class="md-st soon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Bientôt</span>
+                        </div>
+                        <h3>Stocks</h3>
+                        <p>Les ventes de la caisse décomptent le stock, alertes avant la rupture.</p>
+                    </article>
+                    <article class="md is-plan">
+                        <div class="md-top">
+                            <span class="md-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></svg></span>
+                            <span class="md-st plan"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.33 2q2 0 3.67-.78a.5.5 0 0 1 .7.46v10.64a1 1 0 0 1-.6.92A8 8 0 0 1 15.33 16C13 16 11 14 8 14a8 8 0 0 0-4 1"/></svg>Prévu</span>
+                        </div>
+                        <h3>Boutique associative</h3>
+                        <p>Vendez en ligne les produits de l'association : t-shirts, goodies, carnets de tickets.</p>
+                    </article>
+                    <article class="md is-plan">
+                        <div class="md-top">
+                            <span class="md-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span>
+                            <span class="md-st plan"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.33 2q2 0 3.67-.78a.5.5 0 0 1 .7.46v10.64a1 1 0 0 1-.6.92A8 8 0 0 1 15.33 16C13 16 11 14 8 14a8 8 0 0 0-4 1"/></svg>Prévu</span>
+                        </div>
+                        <h3>Événements</h3>
+                        <p>Concerts, sorties, réunions : inscriptions et planning au même endroit.</p>
+                    </article>
+                    <article class="md is-plan">
+                        <div class="md-top">
+                            <span class="md-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2M13 17v2M13 11v2"/></svg></span>
+                            <span class="md-st plan"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.33 2q2 0 3.67-.78a.5.5 0 0 1 .7.46v10.64a1 1 0 0 1-.6.92A8 8 0 0 1 15.33 16C13 16 11 14 8 14a8 8 0 0 0-4 1"/></svg>Prévu</span>
+                        </div>
+                        <h3>Billetterie en ligne</h3>
+                        <p>Une page de vente à vos couleurs, paiement par carte, billets avec QR code.</p>
+                    </article>
+                    <article class="md is-plan">
+                        <div class="md-top">
+                            <span class="md-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4M10 13h4M10 17h4"/></svg></span>
+                            <span class="md-st plan"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.33 2q2 0 3.67-.78a.5.5 0 0 1 .7.46v10.64a1 1 0 0 1-.6.92A8 8 0 0 1 15.33 16C13 16 11 14 8 14a8 8 0 0 0-4 1"/></svg>Prévu</span>
+                        </div>
+                        <h3>Reçus fiscaux</h3>
+                        <p>Cerfa 11580 générés et envoyés aux donateurs, particuliers comme entreprises.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="w sec" id="beta" aria-labelledby="beta-title">
+            <div class="bx">
+                <div class="bx-l">
+                    <span class="beta inv"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v7.31M14 9.3V2M8.5 2h7M14 9.3a6.5 6.5 0 1 1-4 0"/><path d="M5.52 16h12.96"/></svg>Version bêta</span>
+                    <h2 id="beta-title">Qu<span class="qo-t">o</span>r<span class="qo-t">o</span> est en version bêta.</h2>
+                    <p>Les associations qui participent à la bêta nous aident à le construire, et elles en sont remerciées :</p>
+                    <div class="gift">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5C9 3 12 8 12 8s3-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg>
+                        <div><b>Un an gratuit à partir de la sortie officielle.</b><span>Modules compris, pour toutes les associations qui participent à la bêta.</span></div>
+                    </div>
+                    <ul class="ticks">
+                        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Accès à tous les modules pendant la bêta</li>
+                        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Vos retours lus par l'équipe, et pris en compte</li>
+                        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Vos données gardées à la sortie officielle</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="band" id="questions" aria-labelledby="questions-title">
+            <div class="w sec fq-w">
+                <div class="sec-h l">
+                    <span class="kick">Questions</span>
+                    <h2 id="questions-title">Les questions du bureau.</h2>
+                    <p>Une autre question ? Écrivez-nous, un humain vous répond.</p>
+                    <a class="link" href="mailto:contact@quoro.fr">Nous écrire</a>
+                </div>
+                <div class="fqs" data-accordion>
+                    <div class="fq">
+                        <h3><button type="button" class="fq-q" aria-expanded="true" aria-controls="fq-a0" id="fq-q0"><span>Faut-il être comptable pour l'utiliser ?</span><span class="fq-i"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></span></button></h3>
+                        <p class="fq-a" id="fq-a0">Non. Les écrans parlent de recettes, de sorties et de pointage, pas de comptes de classe 6. Le bilan est construit pour vous.</p>
+                    </div>
+                    <div class="fq">
+                        <h3><button type="button" class="fq-q" aria-expanded="true" aria-controls="fq-a1" id="fq-q1"><span>Où sont hébergées nos données ?</span><span class="fq-i"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></span></button></h3>
+                        <p class="fq-a" id="fq-a1">En France, sur des serveurs conformes au RGPD. Vous pouvez tout exporter à tout moment.</p>
+                    </div>
+                    <div class="fq">
+                        <h3><button type="button" class="fq-q" aria-expanded="true" aria-controls="fq-a2" id="fq-q2"><span>Et si le trésorier change ?</span><span class="fq-i"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></span></button></h3>
+                        <p class="fq-a" id="fq-a2">Les accès sont nominatifs : on retire l'ancien, on invite le nouveau, l'historique reste.</p>
+                    </div>
+                    <div class="fq">
+                        <h3><button type="button" class="fq-q" aria-expanded="true" aria-controls="fq-a3" id="fq-q3"><span>Que veut dire « version bêta » ?</span><span class="fq-i"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></span></button></h3>
+                        <p class="fq-a" id="fq-a3">Quoro est utilisable dès maintenant, mais il évolue encore. Vous verrez arriver des améliorations régulièrement, et vos retours aident à choisir les prochaines.</p>
+                    </div>
+                    <div class="fq">
+                        <h3><button type="button" class="fq-q" aria-expanded="true" aria-controls="fq-a4" id="fq-q4"><span>Qu'a-t-on en participant à la bêta ?</span><span class="fq-i"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></span></button></h3>
+                        <p class="fq-a" id="fq-a4">Un an gratuit à partir de la sortie officielle, modules compris. Vos données et vos réglages restent en place après la bêta.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="w sec last" aria-labelledby="cta-title">
+            <div class="cta">
                 <div>
-                    <span class="eyebrow">
-                        <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-                        Pour le bureau des associations
-                    </span>
-                    <h1 id="hero-t">Les comptes de votre association, clairs et prêts pour l'AG.</h1>
-                    <p class="lead lead-hero">
-                        Membres, cotisations et trésorerie, pensés pour des bénévoles&nbsp;: des mots
-                        simples, sans jargon comptable.
-                    </p>
-                    <div class="cta-row">
-                        <a class="button button-primary button-cta" href="https://app.asso-pilot.fr/login">Accéder à mon espace</a>
-                        <a class="button button-outline button-cta" href="#fonctions">Voir ce qu'il fait</a>
-                    </div>
-                </div>
-
-                <div class="preview" role="img" aria-label="Aperçu de l'application : 3 596,70 euros disponibles sur les banques et les espèces, 6 200,00 euros d'épargne, 31 adhérents à jour sur 42, et un pointage terminé avec 0,00 euro à retrouver.">
-                    <div class="preview-totals">
-                        <div class="card total">
-                            <span class="small muted">Total disponible</span>
-                            <div class="amount">3 596,70 €</div>
-                            <span class="small muted">Banques et espèces</span>
-                        </div>
-                        <div class="card total">
-                            <span class="small muted">Total épargne</span>
-                            <div class="amount">6 200,00 €</div>
-                            <span class="small muted">Livret A</span>
-                        </div>
-                    </div>
-                    <div class="card fees">
-                        <div class="fees-head">
-                            <b>Cotisations 2026-2027</b>
-                            <span class="small muted">42 adhérents</span>
-                        </div>
-                        <div class="badges">
-                            <span class="badge badge-ok">À jour · 31</span>
-                            <span class="badge badge-warn">Expire bientôt · 3</span>
-                            <span class="badge badge-late">Paiement en attente · 5</span>
-                            <span class="badge badge-sec">Non renouvelé · 2</span>
-                        </div>
-                    </div>
-                    <div class="card reconciliation">
-                        <div>
-                            <span class="small muted">Pointage · Crédit Agricole</span>
-                            <div class="reconciliation-title">Reste à retrouver</div>
-                        </div>
-                        <div class="amount amount-large">0,00 €</div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="fonctions" class="band band-muted" aria-labelledby="f-t">
-            <div class="wrap">
-                <span class="eyebrow">Le socle</span>
-                <h2 id="f-t">Tout ce qu'il faut pour faire tourner une association.</h2>
-                <p class="lead">
-                    Le reste (buvette, billetterie, boutique…) viendra en modules, seulement si
-                    vous en avez besoin.
-                </p>
-                <div class="grid-3">
-                    <article class="card tile">
-                        <span class="tile-icon">
-                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-                        </span>
-                        <h3>Qui est là&nbsp;?</h3>
-                        <p class="muted">Les membres, à jour d'un exercice à l'autre.</p>
-                    </article>
-                    <article class="card tile">
-                        <span class="tile-icon">
-                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
-                        </span>
-                        <h3>Qui a payé&nbsp;?</h3>
-                        <p class="muted">Les cotisations et ce qu'il reste à payer, calculé pour vous.</p>
-                    </article>
-                    <article class="card tile">
-                        <span class="tile-icon">
-                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="3" x2="21" y1="22" y2="22"/><line x1="6" x2="6" y1="18" y2="11"/><line x1="10" x2="10" y1="18" y2="11"/><line x1="14" x2="14" y1="18" y2="11"/><line x1="18" x2="18" y1="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg>
-                        </span>
-                        <h3>Combien il reste&nbsp;?</h3>
-                        <p class="muted">Banques, espèces et épargne, au même endroit.</p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section id="pointage" class="band" aria-labelledby="p-t">
-            <div class="wrap">
-                <span class="eyebrow">Des chiffres crédibles</span>
-                <h2 id="p-t">Saisir, confronter au réel, figer.</h2>
-                <p class="lead">
-                    Chaque ligne est comparée au relevé ou à l'argent compté, puis figée. Vos comptes
-                    d'AG tiennent la route.
-                </p>
-                <ol class="grid-3 steps">
-                    <li class="card tile step">
-                        <span class="step-number" aria-hidden="true">1</span>
-                        <h3>Saisir</h3>
-                        <p class="muted">Une entrée ou une sortie, en quelques champs.</p>
-                    </li>
-                    <li class="card tile step">
-                        <span class="step-number" aria-hidden="true">2</span>
-                        <h3>Confronter au réel</h3>
-                        <p class="muted">On coche ce qu'on retrouve sur le relevé, jusqu'à zéro.</p>
-                    </li>
-                    <li class="card tile step">
-                        <span class="step-number" aria-hidden="true">3</span>
-                        <h3>Figer</h3>
-                        <p class="muted">Les lignes vérifiées ne bougent plus.</p>
-                    </li>
-                </ol>
-            </div>
-        </section>
-
-        <section class="closing" aria-labelledby="c-t">
-            <div class="wrap">
-                <div class="card closing-card">
-                    <img class="logo logo-closing" src="assets/brand_logo.svg" alt="">
-                    <h2 id="c-t">Prêt pour votre prochaine assemblée générale&nbsp;?</h2>
-                    <p class="lead">
-                        Les inscriptions se font sur invitation pour le moment. Pour en demander une,
-                        écrivez à <a class="text-link" href="mailto:contact@asso-pilot.fr">contact@asso-pilot.fr</a>.
-                    </p>
-                    <div class="cta-row cta-center">
-                        <a class="button button-primary button-cta" href="https://app.asso-pilot.fr/login">Se connecter</a>
-                    </div>
+                    <h2 id="cta-title">Gérer son asso comme un pro.</h2>
+                    <p>Un an offert à partir de la sortie officielle, modules compris, pour les associations inscrites durant la bêta.</p>
                 </div>
             </div>
         </section>
     </main>
 
-    <footer class="site-footer">
-        <div class="wrap footer-row">
-            <img class="logo logo-footer" src="assets/brand_logo.svg" alt="AssoPilot">
-            <nav class="footer-links" aria-label="Informations légales">
-                <a href="https://app.asso-pilot.fr/mentions-legales">Mentions légales</a>
-                <a href="https://app.asso-pilot.fr/conditions-utilisation">Conditions d'utilisation</a>
-                <a href="https://app.asso-pilot.fr/confidentialite">Confidentialité</a>
-                <a href="mailto:contact@asso-pilot.fr">Contact</a>
-            </nav>
-            <span>© 2026 AssoPilot</span>
-        </div>
+    <footer class="w ft">
+        <img class="qlogo sm" src="assets/quoro-logo.svg" width="86" height="26" alt="Quoro">
+        <span class="ft-note"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>Hébergé en France · conforme RGPD</span>
+        <nav aria-label="Informations">
+            <a href="https://app.quoro.fr/mentions-legales">Mentions légales</a>
+            <a href="https://app.quoro.fr/confidentialite">Confidentialité</a>
+            <a href="mailto:contact@quoro.fr">Contact</a>
+        </nav>
     </footer>
+</div>
 </body>
 </html>
