@@ -1,45 +1,36 @@
-# AssoPilot - landing page
+# Quoro - landing page
 
-The public page of AssoPilot, served at https://asso-pilot.fr. The
-application itself lives at https://app.asso-pilot.fr.
+The public page of Quoro, to be served at https://quoro.fr. The application
+itself lives at https://app.quoro.fr.
 
-Plain HTML and CSS, no build step: `index.html`, `assets/style.css`, the logo,
-the favicon and the two fonts (Nunito Sans and Inter, served from here, under
-the SIL Open Font License, see `assets/fonts/`). The theme follows the device.
-Open `index.html` in a browser to check a change.
+Plain HTML and CSS with a few lines of JavaScript (the questions accordion),
+no build step, no framework, no tracking and no third-party request:
 
-## Publishing on GitHub Pages
+- `index.html`: the page
+- `assets/style.css`: the styles
+- `assets/script.js`: one answer open at a time in « Questions »
+- `assets/fonts/`: Manrope and Nunito Sans, served from here rather than
+  from Google Fonts (RGPD), under the SIL Open Font License
+- `assets/quoro-logo.svg`, `assets/favicon.svg`, `assets/apple-touch-icon.png`
 
-1. Push this folder to a **public** GitHub repository, branch `main`.
-2. In the repository, Settings > Pages: source "Deploy from a branch",
-   branch `main`, folder `/ (root)`.
-3. Custom domain: `asso-pilot.fr` (the `CNAME` file already holds it).
-   `.nojekyll` tells Pages to serve the files as they are.
-4. At the DNS provider of `asso-pilot.fr`, point the apex at GitHub Pages:
+## Preview locally
 
-   | Type | Name | Value |
-   |------|------|-------|
-   | A | @ | 185.199.108.153 |
-   | A | @ | 185.199.109.153 |
-   | A | @ | 185.199.110.153 |
-   | A | @ | 185.199.111.153 |
-   | AAAA | @ | 2606:50c0:8000::153 |
-   | AAAA | @ | 2606:50c0:8001::153 |
-   | AAAA | @ | 2606:50c0:8002::153 |
-   | AAAA | @ | 2606:50c0:8003::153 |
+Serve the folder with any static server, for example:
 
-   Optionally a `CNAME` record `www` -> `<user>.github.io` so that
-   `www.asso-pilot.fr` redirects to the apex. Keep the `app` record pointing
-   at the application's host.
-5. Once the DNS check passes in Settings > Pages, tick **Enforce HTTPS**
-   (the certificate can take a few minutes to be issued).
-6. Recommended: verify the domain for the account or organisation
-   (Settings > Pages > Verified domains) so no other repository can claim it.
+```bash
+python3 -m http.server 8000
+# then open http://localhost:8000
+```
 
-## Links to the application
+## Deploy
 
-The buttons open https://app.asso-pilot.fr/login (a signed-in user lands on
-the Tableau de bord), the footer the legal pages of the application
-(`/mentions-legales`, `/conditions-utilisation`, `/confidentialite`).
-Registrations are on invitation: the page shows contact@asso-pilot.fr, no
-sign-up button.
+GitHub Pages publishes the `master` branch:
+
+1. Settings > Pages: source "Deploy from a branch", branch `master`, folder
+   `/ (root)`. `.nojekyll` tells Pages to serve the files as they are.
+2. Custom domain: set `quoro.fr` in Settings > Pages (this adds a `CNAME`
+   file), point the DNS apex at GitHub Pages (`A` records `185.199.108.153`
+   to `185.199.111.153`, `AAAA` records `2606:50c0:8000::153` to
+   `2606:50c0:8003::153`), then tick **Enforce HTTPS** once the check passes.
+
+Changes go through a `feature/*` branch and a pull request into `master`.
