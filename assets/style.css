@@ -172,6 +172,41 @@ main > section {
     background: var(--beige);
 }
 
+/* The main call to action: a large orange pill. */
+.btn-main {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 54px;
+    padding: 12px 30px;
+    border-radius: 999px;
+    background: var(--orange);
+    box-shadow: 0 4px 14px rgb(240 100 62 / .25);
+    font: 700 18px/1.2 'Nunito Sans', sans-serif;
+    color: #fff;
+    text-align: center;
+    transition: background-color .15s;
+}
+
+.btn-main:hover {
+    background: var(--orange-t);
+    color: #fff;
+}
+
+.btn-main:focus-visible {
+    outline: 3px solid var(--nuit);
+    outline-offset: 3px;
+}
+
+.cta .btn-main {
+    margin-top: 28px;
+    box-shadow: none;
+}
+
+.cta .btn-main:focus-visible {
+    outline-color: var(--beige);
+}
+
 .beta {
     display: inline-flex;
     align-items: center;
@@ -1344,6 +1379,16 @@ main > section {
 
     .cta p {
         font-size: 15px;
+    }
+
+    .btn-main {
+        min-height: 50px;
+        padding: 10px 24px;
+        font-size: 17px;
+    }
+
+    .cta .btn-main {
+        margin-top: 22px;
     }
 
     /* Footer: stacked, links wrap. */
