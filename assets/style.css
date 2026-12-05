@@ -259,10 +259,11 @@ main > section {
     gap: 8px;
 }
 
-/* Hero */
+/* Hero: always exactly the first screen, under the sticky header. */
 .hero {
-    min-height: calc(100vh - 73px);
-    min-height: calc(100svh - 73px);
+    --nav-h: 73px;
+    height: calc(100vh - var(--nav-h));
+    height: calc(100svh - var(--nav-h));
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -1049,7 +1050,6 @@ main > section {
     }
 
     .hero {
-        min-height: 0;
         padding: 64px 0 96px;
     }
 
@@ -1170,8 +1170,7 @@ main > section {
 
     /* Hero: fills the first screen, stats as compact rows. */
     .hero {
-        min-height: calc(100vh - 60px);
-        min-height: calc(100svh - 60px);
+        --nav-h: 61px;
         padding: 28px 0 64px;
     }
 
@@ -1342,5 +1341,55 @@ main > section {
     .ft nav {
         margin-left: 0;
         gap: 14px;
+    }
+}
+
+/* Short screens: tighten the hero so it still fits in one screen. */
+@media (min-width: 641px) and (max-height: 820px) {
+    .hero {
+        padding: 24px 0 64px;
+    }
+
+    .h-txt {
+        gap: 18px;
+    }
+
+    .hero h1 {
+        font-size: 52px;
+    }
+
+    .h-stats {
+        margin-top: 36px;
+    }
+
+    .hs {
+        padding: 16px 24px;
+    }
+
+    .hs b {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 640px) and (max-height: 700px) {
+    .hero {
+        padding: 16px 0 52px;
+    }
+
+    .h-txt {
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .h-stats {
+        margin-top: 16px;
+    }
+
+    .hs {
+        min-height: 52px;
+        padding: 8px 14px;
     }
 }
