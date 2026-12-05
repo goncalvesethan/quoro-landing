@@ -33,4 +33,9 @@ GitHub Pages publishes the `master` branch:
    to `185.199.111.153`, `AAAA` records `2606:50c0:8000::153` to
    `2606:50c0:8003::153`), then tick **Enforce HTTPS** once the check passes.
 
+Cloudflare sits in front of Pages and keeps `style.css` and `script.js` for
+up to 4 hours. `index.html` loads them as `style.css?v=YYYY-MM-DD`: change
+that date in both links whenever one of the two files changes, or visitors
+keep the previous version.
+
 Changes go through a `feature/*` branch and a pull request into `master`.
