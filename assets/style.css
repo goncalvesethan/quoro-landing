@@ -218,19 +218,22 @@ main > section {
     outline-offset: 3px;
 }
 
-.cta .btn-main {
+.cta .btn-main,
+.bx .btn-main {
     margin-top: 28px;
     background: var(--orange);
     box-shadow: none;
     color: #fff;
 }
 
-.cta .btn-main:hover {
+.cta .btn-main:hover,
+.bx .btn-main:hover {
     background: var(--orange-t);
     color: #fff;
 }
 
-.cta .btn-main:focus-visible {
+.cta .btn-main:focus-visible,
+.bx .btn-main:focus-visible {
     outline-color: var(--beige);
 }
 
