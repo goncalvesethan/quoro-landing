@@ -261,7 +261,8 @@ main > section {
 
 /* Hero */
 .hero {
-    min-height: 828px;
+    min-height: calc(100vh - 73px);
+    min-height: calc(100svh - 73px);
     display: flex;
     flex-direction: column;
     align-items: center;
