@@ -343,38 +343,50 @@ main > section {
     left: 50%;
     transform: translateX(-50%);
     display: inline-flex;
-    flex-direction: column;
     align-items: center;
-    gap: 2px;
+    gap: 8px;
+    padding: 9px 18px 9px 22px;
+    border: 1.5px solid var(--orange);
+    border-radius: 999px;
+    background: var(--orange);
+    box-shadow: 0 4px 14px rgb(240 100 62 / .25);
     font-size: 16px;
     font-weight: 700;
-    color: var(--mut);
+    color: #fff;
     white-space: nowrap;
+    transition: background-color .15s, border-color .15s;
+    animation: qbob 2s ease-in-out infinite;
 }
 
 .more:hover {
-    color: var(--nuit);
+    border-color: var(--orange-t);
+    background: var(--orange-t);
+    color: #fff;
 }
 
 .more-i {
     display: flex;
-    color: var(--orange);
-    animation: qbob 1.8s ease-in-out infinite;
 }
 
+.more-i svg {
+    width: 18px;
+    height: 18px;
+}
+
+/* The whole button bobs; it keeps its centring translate. */
 @keyframes qbob {
     0%,
     100% {
-        transform: translateY(0);
+        transform: translate(-50%, 0);
     }
 
     50% {
-        transform: translateY(5px);
+        transform: translate(-50%, 4px);
     }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .more-i {
+    .more {
         animation: none;
     }
 }
@@ -1221,6 +1233,7 @@ main > section {
 
     .more {
         bottom: 16px;
+        padding: 7px 14px 7px 18px;
         font-size: 14px;
     }
 
@@ -1349,7 +1362,11 @@ main > section {
 /* Short screens: tighten the hero so it still fits in one screen. */
 @media (min-width: 641px) and (max-height: 820px) {
     .hero {
-        padding: 24px 0 64px;
+        padding: 16px 0 80px;
+    }
+
+    .more {
+        bottom: 18px;
     }
 
     .h-txt {
