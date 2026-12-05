@@ -1354,20 +1354,12 @@ main > section {
         gap: 18px;
     }
 
-    .hero h1 {
-        font-size: 52px;
-    }
-
     .h-stats {
         margin-top: 36px;
     }
 
     .hs {
         padding: 16px 24px;
-    }
-
-    .hs b {
-        font-size: 30px;
     }
 }
 
@@ -1378,10 +1370,6 @@ main > section {
 
     .h-txt {
         gap: 12px;
-    }
-
-    .hero h1 {
-        font-size: 32px;
     }
 
     .h-stats {
