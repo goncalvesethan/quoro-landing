@@ -968,6 +968,41 @@ main > section {
     max-width: 640px;
 }
 
+/* Demo: one button per board role */
+.sec.demo {
+    padding-bottom: 0;
+}
+
+.demo-r {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.demo-b {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 200px;
+    min-height: 56px;
+    padding: 12px 28px;
+    border: 2px solid var(--orange);
+    border-radius: 999px;
+    background: #fff;
+    font: 700 18px/1.2 'Nunito Sans', sans-serif;
+    color: var(--orange-t);
+    transition: background-color .15s, color .15s;
+}
+
+.demo-b:hover {
+    background: var(--orange);
+    color: #fff;
+}
+
 /* Closing call */
 .sec.last {
     padding-top: 96px;
@@ -1330,6 +1365,19 @@ main > section {
     .fq-q {
         font-size: 16px;
         padding: 18px 0;
+    }
+
+    /* Demo: the three roles stacked, full width. */
+    .demo-r {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .demo-b {
+        width: 100%;
+        min-height: 52px;
+        font-size: 17px;
     }
 
     /* Closing call */
