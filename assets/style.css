@@ -191,7 +191,7 @@ main > section {
 }
 
 /* The main call to action, as in the mockup: a navy button (.btn-primary
-   .btn-lg) with the mail icon; orange on the navy closing block. */
+   .btn-lg) with the mail icon; orange on the navy beta block. */
 .btn-main {
     display: inline-flex;
     align-items: center;
@@ -218,7 +218,6 @@ main > section {
     outline-offset: 3px;
 }
 
-.cta .btn-main,
 .bx .btn-main {
     margin-top: 28px;
     background: var(--orange);
@@ -226,13 +225,11 @@ main > section {
     color: #fff;
 }
 
-.cta .btn-main:hover,
 .bx .btn-main:hover {
     background: var(--orange-t);
     color: #fff;
 }
 
-.cta .btn-main:focus-visible,
 .bx .btn-main:focus-visible {
     outline-color: var(--beige);
 }
@@ -1419,10 +1416,6 @@ main > section {
     .btn-main {
         height: 50px;
         padding: 0 20px;
-    }
-
-    .cta .btn-main {
-        margin-top: 22px;
     }
 
     /* Footer: stacked, links wrap. */
