@@ -172,24 +172,44 @@ main > section {
     background: var(--beige);
 }
 
-/* The main call to action: a large orange pill. */
+/* The header's « Demander une invitation »: the navy .btn-primary of the
+   mockup, at the size of « Se connecter ». */
+.btn-primary {
+    background: var(--nuit);
+    box-shadow: 0 1px 2px rgb(27 31 59 / .2);
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background: #2A2F52;
+    color: #fff;
+}
+
+.btn-primary:focus-visible {
+    outline: 3px solid var(--nuit);
+    outline-offset: 3px;
+}
+
+/* The main call to action, as in the mockup: a navy button (.btn-primary
+   .btn-lg) with the mail icon; orange on the navy closing block. */
 .btn-main {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    min-height: 54px;
-    padding: 12px 30px;
-    border-radius: 999px;
-    background: var(--orange);
-    box-shadow: 0 4px 14px rgb(240 100 62 / .25);
-    font: 700 18px/1.2 'Nunito Sans', sans-serif;
+    gap: 8px;
+    height: 52px;
+    padding: 0 24px;
+    border-radius: 14px;
+    background: var(--nuit);
+    box-shadow: 0 1px 2px rgb(27 31 59 / .2);
+    font: 700 16px 'Nunito Sans', sans-serif;
     color: #fff;
-    text-align: center;
+    white-space: nowrap;
     transition: background-color .15s;
 }
 
 .btn-main:hover {
-    background: var(--orange-t);
+    background: #2A2F52;
     color: #fff;
 }
 
@@ -200,7 +220,14 @@ main > section {
 
 .cta .btn-main {
     margin-top: 28px;
+    background: var(--orange);
     box-shadow: none;
+    color: #fff;
+}
+
+.cta .btn-main:hover {
+    background: var(--orange-t);
+    color: #fff;
 }
 
 .cta .btn-main:focus-visible {
@@ -1189,6 +1216,11 @@ main > section {
         height: 28px;
     }
 
+    /* The hero carries the invitation button on a phone. */
+    .nav-r .btn-primary {
+        display: none;
+    }
+
     .nav-r .btn {
         height: 36px;
         padding: 0 12px;
@@ -1382,9 +1414,8 @@ main > section {
     }
 
     .btn-main {
-        min-height: 50px;
-        padding: 10px 24px;
-        font-size: 17px;
+        height: 50px;
+        padding: 0 20px;
     }
 
     .cta .btn-main {
