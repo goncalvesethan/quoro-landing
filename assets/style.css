@@ -917,6 +917,12 @@ main > section {
     font-size: 15px;
 }
 
+/* The full status badge copied under the title of an opened card: a phone
+   only. */
+.md-badge {
+    display: none;
+}
+
 /* The title and, on a phone, the (i) button that shows the description. */
 .md-h {
     display: flex;
@@ -1474,7 +1480,7 @@ main > section {
     }
 
     .md {
-        padding: 16px 18px;
+        padding: 12px 14px;
     }
 
     /* A phone shows the title alone; the (i) button opens the description.
@@ -1483,7 +1489,97 @@ main > section {
         display: inline-flex;
     }
 
-    [data-module-info].js .md-d:not(.open) {
+    /* One line per module: icon, title, status, (i); the description
+       opens under it. */
+    .md {
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr) auto auto;
+        grid-template-rows: 44px;
+        align-items: center;
+        column-gap: 10px;
+        row-gap: 10px;
+    }
+
+    .md-top,
+    .md-h {
+        display: contents;
+    }
+
+    .md-ic {
+        grid-column: 1;
+        grid-row: 1;
+        width: 36px;
+        height: 36px;
+        border-radius: 10px;
+    }
+
+    .md-ic svg {
+        width: 18px;
+        height: 18px;
+    }
+
+    .md h3 {
+        grid-column: 2;
+        grid-row: 1;
+        font-size: 16px;
+        line-height: 1.25;
+    }
+
+    /* The status as its icon alone, the legend above naming each one:
+       the title gets the room to fit, every card the same height. The
+       word stays for screen readers. */
+    .md .md-st {
+        grid-column: 3;
+        grid-row: 1;
+        width: 28px;
+        height: 28px;
+        padding: 0;
+        gap: 0;
+        justify-content: center;
+        font-size: 0;
+    }
+
+    /* Under an opened card, its full status badge, then the description. */
+    .md .md-st.md-badge {
+        display: inline-flex;
+        grid-column: 1 / -1;
+        grid-row: auto;
+        justify-self: start;
+        width: auto;
+        height: 26px;
+        padding: 0 10px;
+        gap: 5px;
+        font-size: 12.5px;
+    }
+
+    .md .md-st.md-badge svg {
+        width: 13px;
+        height: 13px;
+    }
+
+    /* Opened, the card shows the full badge: the icon alone gives way,
+       its place kept so the title does not move. */
+    .md.open .md-top .md-st {
+        visibility: hidden;
+    }
+
+    .md .md-st svg {
+        width: 15px;
+        height: 15px;
+    }
+
+    .md-info {
+        grid-column: 4;
+        grid-row: 1;
+        margin: 0 -8px 0 -4px;
+    }
+
+    .md-d {
+        grid-column: 1 / -1;
+    }
+
+    [data-module-info].js .md:not(.open) .md-d,
+    [data-module-info].js .md:not(.open) .md-badge {
         display: none;
     }
 
