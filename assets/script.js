@@ -19,3 +19,15 @@ document.querySelectorAll('[data-accordion]').forEach((list) => {
 
     open(buttons[0]);
 });
+
+// Modules, on a phone: the (i) button of a card shows its description.
+document.querySelectorAll('[data-module-info]').forEach((list) => {
+    list.classList.add('js');
+    list.querySelectorAll('.md-info').forEach((button) => {
+        button.addEventListener('click', () => {
+            const open = button.getAttribute('aria-expanded') !== 'true';
+            button.setAttribute('aria-expanded', open ? 'true' : 'false');
+            document.getElementById(button.getAttribute('aria-controls')).classList.toggle('open', open);
+        });
+    });
+});

@@ -917,6 +917,41 @@ main > section {
     font-size: 15px;
 }
 
+/* The title and, on a phone, the (i) button that shows the description. */
+.md-h {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.md-info {
+    display: none;
+    flex: none;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    margin: -6px -8px -6px 0;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--mut);
+    cursor: pointer;
+}
+
+.md-info:hover,
+.md-info[aria-expanded="true"] {
+    background: var(--beige);
+    color: var(--nuit);
+}
+
+.md-info:focus-visible {
+    outline: 3px solid var(--nuit);
+    outline-offset: 2px;
+}
+
+
 /* Beta */
 .bx {
     position: relative;
@@ -1440,7 +1475,17 @@ main > section {
     }
 
     .md {
-        padding: 20px;
+        padding: 16px 18px;
+    }
+
+    /* A phone shows the title alone; the (i) button opens the description.
+       Without JavaScript every description stays visible. */
+    .md-info {
+        display: inline-flex;
+    }
+
+    [data-module-info].js .md-d:not(.open) {
+        display: none;
     }
 
     /* Beta */

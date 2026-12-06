@@ -23,8 +23,8 @@
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
     <link rel="preload" href="assets/fonts/nunito-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/style.css?v=2026-12-06-7">
-    <script src="assets/script.js?v=2026-12-06-7" defer></script>
+    <link rel="stylesheet" href="assets/style.css?v=2026-12-06-m1">
+    <script src="assets/script.js?v=2026-12-06-m1" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -146,78 +146,105 @@
                         <span class="md-st plan"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.33 2q2 0 3.67-.78a.5.5 0 0 1 .7.46v10.64a1 1 0 0 1-.6.92A8 8 0 0 1 15.33 16C13 16 11 14 8 14a8 8 0 0 0-4 1"/></svg>Prévu</span>
                     </div>
                 </div>
-                <div class="mods">
+                <div class="mods" data-module-info>
                     <article class="md is-ok">
                         <div class="md-top">
                             <span class="md-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
                             <span class="md-st ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Disponible</span>
                         </div>
-                        <h3>Membres et cotisations</h3>
-                        <p>Fiches, qualités, formules et échéanciers, avec ce qu'il reste à payer calculé pour vous.</p>
+                        <div class="md-h">
+                            <h3>Membres et cotisations</h3>
+                            <button type="button" class="md-info" aria-expanded="false" aria-controls="md-d1" aria-label="Description : Membres et cotisations"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg></button>
+                        </div>
+                        <p class="md-d" id="md-d1">Fiches, qualités, formules et échéanciers, avec ce qu'il reste à payer calculé pour vous.</p>
                     </article>
                     <article class="md is-ok">
                         <div class="md-top">
                             <span class="md-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 22h18M6 18v-7M10 18v-7M14 18v-7M18 18v-7M12 2l8 5H4z"/></svg></span>
                             <span class="md-st ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Disponible</span>
                         </div>
-                        <h3>Trésorerie et pointage</h3>
-                        <p>Comptes, opérations, chèques à encaisser et pointage jusqu'à zéro.</p>
+                        <div class="md-h">
+                            <h3>Trésorerie et pointage</h3>
+                            <button type="button" class="md-info" aria-expanded="false" aria-controls="md-d2" aria-label="Description : Trésorerie et pointage"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg></button>
+                        </div>
+                        <p class="md-d" id="md-d2">Comptes, opérations, chèques à encaisser et pointage jusqu'à zéro.</p>
                     </article>
                     <article class="md is-soon">
                         <div class="md-top">
                             <span class="md-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></svg></span>
                             <span class="md-st soon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Bientôt</span>
                         </div>
-                        <h3>Budget et bilan</h3>
-                        <p>Prévu, réalisé et compte de résultat, prêts pour l'assemblée générale.</p>
+                        <div class="md-h">
+                            <h3>Budget et bilan</h3>
+                            <button type="button" class="md-info" aria-expanded="false" aria-controls="md-d3" aria-label="Description : Budget et bilan"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg></button>
+                        </div>
+                        <p class="md-d" id="md-d3">Prévu, réalisé et compte de résultat, prêts pour l'assemblée générale.</p>
                     </article>
                     <article class="md is-soon">
                         <div class="md-top">
                             <span class="md-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg></span>
                             <span class="md-st soon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Bientôt</span>
                         </div>
-                        <h3>Caisse du bar</h3>
-                        <p>Une caisse tactile avec paniers par personne, tarif membre et remises.</p>
+                        <div class="md-h">
+                            <h3>Caisse du bar</h3>
+                            <button type="button" class="md-info" aria-expanded="false" aria-controls="md-d4" aria-label="Description : Caisse du bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg></button>
+                        </div>
+                        <p class="md-d" id="md-d4">Une caisse tactile avec paniers par personne, tarif membre et remises.</p>
                     </article>
                     <article class="md is-soon">
                         <div class="md-top">
                             <span class="md-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></svg></span>
                             <span class="md-st soon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Bientôt</span>
                         </div>
-                        <h3>Stocks</h3>
-                        <p>Les ventes de la caisse décomptent le stock, alertes avant la rupture.</p>
+                        <div class="md-h">
+                            <h3>Stocks</h3>
+                            <button type="button" class="md-info" aria-expanded="false" aria-controls="md-d5" aria-label="Description : Stocks"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg></button>
+                        </div>
+                        <p class="md-d" id="md-d5">Les ventes de la caisse décomptent le stock, alertes avant la rupture.</p>
                     </article>
                     <article class="md is-plan">
                         <div class="md-top">
                             <span class="md-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></svg></span>
                             <span class="md-st plan"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.33 2q2 0 3.67-.78a.5.5 0 0 1 .7.46v10.64a1 1 0 0 1-.6.92A8 8 0 0 1 15.33 16C13 16 11 14 8 14a8 8 0 0 0-4 1"/></svg>Prévu</span>
                         </div>
-                        <h3>Boutique associative</h3>
-                        <p>Vendez en ligne les produits de l'association : t-shirts, goodies, carnets de tickets.</p>
+                        <div class="md-h">
+                            <h3>Boutique associative</h3>
+                            <button type="button" class="md-info" aria-expanded="false" aria-controls="md-d6" aria-label="Description : Boutique associative"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg></button>
+                        </div>
+                        <p class="md-d" id="md-d6">Vendez en ligne les produits de l'association : t-shirts, goodies, carnets de tickets.</p>
                     </article>
                     <article class="md is-plan">
                         <div class="md-top">
                             <span class="md-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span>
                             <span class="md-st plan"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.33 2q2 0 3.67-.78a.5.5 0 0 1 .7.46v10.64a1 1 0 0 1-.6.92A8 8 0 0 1 15.33 16C13 16 11 14 8 14a8 8 0 0 0-4 1"/></svg>Prévu</span>
                         </div>
-                        <h3>Événements</h3>
-                        <p>Concerts, sorties, réunions : inscriptions et planning au même endroit.</p>
+                        <div class="md-h">
+                            <h3>Événements</h3>
+                            <button type="button" class="md-info" aria-expanded="false" aria-controls="md-d7" aria-label="Description : Événements"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg></button>
+                        </div>
+                        <p class="md-d" id="md-d7">Concerts, sorties, réunions : inscriptions et planning au même endroit.</p>
                     </article>
                     <article class="md is-plan">
                         <div class="md-top">
                             <span class="md-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2M13 17v2M13 11v2"/></svg></span>
                             <span class="md-st plan"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.33 2q2 0 3.67-.78a.5.5 0 0 1 .7.46v10.64a1 1 0 0 1-.6.92A8 8 0 0 1 15.33 16C13 16 11 14 8 14a8 8 0 0 0-4 1"/></svg>Prévu</span>
                         </div>
-                        <h3>Billetterie en ligne</h3>
-                        <p>Une page de vente à vos couleurs, paiement par carte, billets avec QR code.</p>
+                        <div class="md-h">
+                            <h3>Billetterie en ligne</h3>
+                            <button type="button" class="md-info" aria-expanded="false" aria-controls="md-d8" aria-label="Description : Billetterie en ligne"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg></button>
+                        </div>
+                        <p class="md-d" id="md-d8">Une page de vente à vos couleurs, paiement par carte, billets avec QR code.</p>
                     </article>
                     <article class="md is-plan">
                         <div class="md-top">
                             <span class="md-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4M10 13h4M10 17h4"/></svg></span>
                             <span class="md-st plan"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.33 2q2 0 3.67-.78a.5.5 0 0 1 .7.46v10.64a1 1 0 0 1-.6.92A8 8 0 0 1 15.33 16C13 16 11 14 8 14a8 8 0 0 0-4 1"/></svg>Prévu</span>
                         </div>
-                        <h3>Reçus fiscaux</h3>
-                        <p>Cerfa 11580 générés et envoyés aux donateurs, particuliers comme entreprises.</p>
+                        <div class="md-h">
+                            <h3>Reçus fiscaux</h3>
+                            <button type="button" class="md-info" aria-expanded="false" aria-controls="md-d9" aria-label="Description : Reçus fiscaux"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg></button>
+                        </div>
+                        <p class="md-d" id="md-d9">Cerfa 11580 générés et envoyés aux donateurs, particuliers comme entreprises.</p>
                     </article>
                 </div>
             </div>
