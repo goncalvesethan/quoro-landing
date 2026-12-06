@@ -191,7 +191,7 @@ main > section {
 }
 
 /* The main call to action, as in the mockup: a navy button (.btn-primary
-   .btn-lg) with the mail icon; orange on the navy beta block. */
+   .btn-lg) with the mail icon; orange on the navy closing block. */
 .btn-main {
     display: inline-flex;
     align-items: center;
@@ -219,7 +219,6 @@ main > section {
 }
 
 .bx .btn-main {
-    margin-top: 28px;
     background: var(--orange);
     box-shadow: none;
     color: #fff;
@@ -231,6 +230,79 @@ main > section {
 }
 
 .bx .btn-main:focus-visible {
+    outline-color: var(--beige);
+}
+
+/* The calls to action side by side, as in the mockup: the invitation, then
+   the demo. */
+.ctas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.bx .ctas {
+    margin-top: 28px;
+}
+
+/* In the beta block the buttons sit on the right, level with the ticks;
+   they go under the text, still on the right, when the block narrows. */
+.bx {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    column-gap: 32px;
+}
+
+.bx .ctas {
+    position: relative;
+    z-index: 1;
+    margin-left: auto;
+    justify-content: flex-end;
+}
+
+/* « Voir la démo »: the mockup's outline button, white on the page and
+   transparent on the navy blocks (.inv). Opens the demo in a new tab. */
+.btn-demo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: 52px;
+    padding: 0 24px;
+    border-radius: 14px;
+    border: 1px solid #DED2C1;
+    background: #fff;
+    font: 700 16px 'Nunito Sans', sans-serif;
+    color: var(--nuit);
+    white-space: nowrap;
+    transition: background-color .15s;
+}
+
+.btn-demo:hover {
+    background: var(--beige);
+    color: var(--nuit);
+}
+
+.btn-demo:focus-visible {
+    outline: 3px solid var(--nuit);
+    outline-offset: 3px;
+}
+
+.btn-demo.inv {
+    border-color: rgb(243 233 220 / .3);
+    background: transparent;
+    color: var(--beige);
+}
+
+.btn-demo.inv:hover {
+    background: rgb(243 233 220 / .08);
+    color: var(--beige);
+}
+
+.btn-demo.inv:focus-visible {
     outline-color: var(--beige);
 }
 
@@ -1377,6 +1449,11 @@ main > section {
         border-radius: 22px;
     }
 
+    .bx .ctas {
+        margin-left: 0;
+        justify-content: flex-start;
+    }
+
     .bx h2 {
         font-size: 28px;
     }
@@ -1413,7 +1490,8 @@ main > section {
         font-size: 15px;
     }
 
-    .btn-main {
+    .btn-main,
+    .btn-demo {
         height: 50px;
         padding: 0 20px;
     }
